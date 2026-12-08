@@ -1,161 +1,322 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Simulado NP2 · Direito Constitucional</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Simulado Constitucional NP2 · Capibaribe</title>
 <style>
-:root{--bg:#f4f7fb;--card:#fff;--ink:#122033;--muted:#68778b;--navy:#0e2747;--blue:#2f6fed;--green:#18864b;--red:#c63c3c;--line:#dbe3ef;--gold:#d8a638}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--ink)}
-header{background:linear-gradient(135deg,#0b203b,#173b67);color:#fff;padding:22px 16px 18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0002}
-.wrap{max-width:900px;margin:auto}.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.brand{font-weight:900;font-size:21px;letter-spacing:.1px}.sub{opacity:.82;font-size:13px;margin-top:3px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tab{border:0;border-radius:999px;padding:9px 13px;font-weight:800;background:#ffffff17;color:#fff}.tab.active{background:#fff;color:#12345d}
-main{padding:18px 14px 40px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 8px 25px #1836530d}
-h1,h2,h3{margin:0 0 10px}h2{font-size:20px}.muted{color:var(--muted)}.big{font-size:28px;font-weight:900}
-.btn{width:100%;border:0;border-radius:13px;padding:12px 14px;font-weight:900;font-size:15px;background:var(--navy);color:#fff;margin-top:10px}.btn.alt{background:#eef3fb;color:#183653;border:1px solid #d8e1ee}.btn:active{transform:scale(.99)}
-.pill{display:inline-block;border-radius:999px;padding:5px 9px;font-size:12px;font-weight:800;background:#eaf1ff;color:#315eaf}.gold{background:#fff6d9;color:#7d5e00}
-.qhead{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:13px}.counter{font-weight:900}.topic{font-size:12px;font-weight:900;color:#315eaf}
-.qtext{font-size:17px;font-weight:760;line-height:1.45;white-space:pre-line}.answers{display:grid;gap:9px;margin-top:15px}
-.answer{border:1.5px solid #d9e2ee;background:#fff;border-radius:14px;padding:13px 14px;text-align:left;font-size:15px;line-height:1.35}.answer:hover{border-color:#9db8e6}.answer.selected{border-color:#2f6fed;background:#edf4ff}.answer.good{border-color:#2a9d60;background:#ebfff3}.answer.bad{border-color:#d14d4d;background:#fff0f0}
-.feedback{margin-top:14px;border-radius:14px;padding:13px;line-height:1.45;font-size:14px}.feedback.ok{background:#ecfbf2;border:1px solid #bfe8cf}.feedback.no{background:#fff1f1;border:1px solid #efcaca}
-.progress{height:8px;background:#e4eaf3;border-radius:999px;overflow:hidden;margin:13px 0}.bar{height:100%;background:#2f6fed;width:0}
-.statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{text-align:center;background:#f7f9fc;border:1px solid var(--line);padding:12px;border-radius:14px}.stat b{display:block;font-size:21px}
-.err{border-left:4px solid #d14d4d;padding-left:12px;margin:12px 0}.hidden{display:none!important}.small{font-size:12px}.score{font-size:48px;font-weight:1000;color:#12345d}
-@media(max-width:720px){.grid,.statrow{grid-template-columns:1fr}.brand{font-size:18px}header{position:static}.qtext{font-size:16px}.card{padding:15px}}
+:root{--bg:#f3f7fb;--card:#fff;--ink:#17263a;--muted:#66768a;--navy:#0b2d55;--blue:#1f66d1;--green:#14824a;--red:#c43c3c;--line:#d7e1ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+header{background:#0b4b88;color:#fff;padding:17px 14px}.wrap{max-width:920px;margin:auto}
+.brand{font-size:20px;font-weight:900}.sub{font-size:12px;opacity:.88;margin-top:4px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.tab{border:1px solid #ffffff55;background:#ffffff14;color:#fff;border-radius:8px;padding:8px 11px;font-weight:800}.tab.active{background:#fff;color:#0b4b88}
+main{padding:16px 12px 40px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px;box-shadow:0 5px 18px #163b6110}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pill{display:inline-block;background:#eaf3ff;color:#275b9d;font-size:11px;font-weight:800;border-radius:999px;padding:5px 8px}
+h2,h3{margin:8px 0}.muted{color:var(--muted);line-height:1.45}.btn{border:0;border-radius:9px;background:#0b4b88;color:#fff;font-weight:900;padding:12px 14px;width:100%;font-size:15px;margin-top:9px}.btn.alt{background:#edf3fa;color:#163b62;border:1px solid #cfdae7}
+.qtop{display:flex;justify-content:space-between;gap:10px;font-weight:800;font-size:12px;color:#4f647a}.progress{height:7px;background:#e4eaf2;border-radius:99px;overflow:hidden;margin:10px 0 15px}.bar{height:100%;background:#1f66d1}
+.stem{font-size:16px;font-weight:800;line-height:1.45}.items{margin:13px 0 15px}.item{font-size:14px;line-height:1.5;margin:7px 0}.options{display:grid;gap:9px}
+.option{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #cfd9e6;background:#fff;border-radius:10px;padding:12px;cursor:pointer;line-height:1.4;font-size:14px}
+.option:hover{border-color:#7ca9df}.option input{width:21px;height:21px;min-width:21px;margin:0;accent-color:#1769ce}.option.sel{background:#eef6ff;border-color:#1f66d1}.option.good{background:#edfff4;border-color:#25935b}.option.bad{background:#fff0f0;border-color:#cf4c4c}
+.feedback{margin-top:12px;padding:12px;border-radius:9px;font-size:14px;line-height:1.45}.ok{background:#edfff4;border:1px solid #b8e4ca}.no{background:#fff1f1;border:1px solid #efc2c2}
+.hidden{display:none!important}.score{font-size:46px;font-weight:1000;color:#0b4b88;text-align:center}.center{text-align:center}
+.statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.stat{background:#f8fafc;border:1px solid #dce4ee;border-radius:10px;padding:12px;text-align:center}.stat b{display:block;font-size:21px}.err{border-left:4px solid #ca4141;padding:9px 10px;margin:10px 0;background:#fff8f8}.small{font-size:12px}
+@media(max-width:720px){.grid,.statrow{grid-template-columns:1fr}.brand{font-size:18px}.stem{font-size:15px}.option{font-size:13px}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="top"><div><div class="brand">Direito Constitucional · NP2</div><div class="sub">Prof. Ismael Capibaribe · treino sem consulta</div></div><span class="pill gold">5 alternativas · estilo NP1</span></div>
-<div class="tabs"><button class="tab active" data-view="treino">Treino</button><button class="tab" data-view="desempenho">Desempenho</button><button class="tab" data-view="erros">Caderno de erros <span id="errCount">0</span></button></div></div></header>
+<header><div class="wrap"><div class="brand">Direito Constitucional · NP2</div><div class="sub">Prof. Ismael Capibaribe · formato inspirado na objetiva NP1</div>
+<nav><button class="tab active" data-v="treino">Treino</button><button class="tab" data-v="desempenho">Desempenho</button><button class="tab" data-v="erros">Caderno de erros (<span id="errBadge">0</span>)</button></nav></div></header>
 <main><div class="wrap">
 <section id="treino">
-<div id="home">
-<div class="card"><h2>Simulado da NP2</h2><p class="muted">Questões embaralhadas, alternativas em posições diferentes, correção imediata e caderno de erros automático. Faça sem Constituição para testar se você realmente memorizou.</p>
+<div id="home" class="card">
+<h2>Escolha o assunto</h2><p class="muted">Agora as questões seguem o padrão da NP1: afirmativas I–V, combinações, sequências V/F, cinco alternativas e pegadinhas de prazo, exceção e uma palavra trocada.</p>
 <div class="grid">
-<div class="card"><span class="pill">Art. 12</span><h3>Nacionalidade</h3><p class="muted">Natos, naturalizados, cargos privativos, extradição e perda.</p><button class="btn" onclick="startTopic('Nacionalidade')">10 questões</button></div>
-<div class="card"><span class="pill">Arts. 14–16</span><h3>Direitos políticos</h3><p class="muted">Voto, elegibilidade, idades, reeleição, inelegibilidades e militares.</p><button class="btn" onclick="startTopic('Direitos Políticos')">10 questões</button></div>
-<div class="card"><span class="pill">Art. 17</span><h3>Partidos políticos</h3><p class="muted">Registro, autonomia, coligações, federações e fidelidade.</p><button class="btn" onclick="startTopic('Partidos Políticos')">10 questões</button></div>
+<div class="card"><span class="pill">Art. 12</span><h3>Nacionalidade</h3><button class="btn" onclick="startTopic('Nacionalidade')">10 questões</button></div>
+<div class="card"><span class="pill">Arts. 14–16</span><h3>Direitos políticos</h3><button class="btn" onclick="startTopic('Direitos Políticos')">10 questões</button></div>
+<div class="card"><span class="pill">Art. 17</span><h3>Partidos políticos</h3><button class="btn" onclick="startTopic('Partidos Políticos')">10 questões</button></div>
 </div>
 <button class="btn" onclick="startGeneral()">PROVA COMPLETA · 30 QUESTÕES</button>
-<button class="btn alt" onclick="startErrors()">REVISAR MEUS ERROS</button>
-</div></div>
-<div id="quiz" class="hidden">
-<div class="card"><div class="qhead"><span id="qtopic" class="topic"></span><span id="qcounter" class="counter"></span></div><div class="progress"><div id="bar" class="bar"></div></div>
-<div id="qtext" class="qtext"></div><div id="answers" class="answers"></div><div id="feedback"></div>
-<button id="confirm" class="btn" onclick="confirmAnswer()" disabled>CONFIRMAR RESPOSTA</button>
-<button id="next" class="btn hidden" onclick="nextQuestion()">PRÓXIMA</button></div>
+<button class="btn alt" onclick="startErrors()">REVISAR CADERNO DE ERROS</button>
 </div>
-<div id="result" class="hidden"><div class="card" style="text-align:center"><div class="muted">Sua nota</div><div id="score" class="score"></div><div id="resultText" class="muted"></div><button class="btn" onclick="goHome()">NOVA RODADA</button><button class="btn alt" onclick="showView('erros')">VER CADERNO DE ERROS</button></div></div>
+<div id="quiz" class="hidden card">
+<div class="qtop"><span id="topic"></span><span id="counter"></span></div><div class="progress"><div id="bar" class="bar"></div></div>
+<div id="stem" class="stem"></div><div id="items" class="items"></div><div id="options" class="options"></div><div id="feedback"></div>
+<button id="confirmBtn" class="btn" onclick="confirmAnswer()" disabled>CONFIRMAR RESPOSTA</button>
+<button id="nextBtn" class="btn hidden" onclick="nextQuestion()">PRÓXIMA QUESTÃO</button>
+</div>
+<div id="result" class="hidden card center"><div class="muted">Resultado</div><div id="score" class="score"></div><div id="scoreText" class="muted"></div><button class="btn" onclick="goHome()">NOVA RODADA</button><button class="btn alt" onclick="showView('erros')">VER ERROS</button></div>
 </section>
-<section id="desempenho" class="hidden">
-<div class="card"><h2>Desempenho</h2><div class="statrow"><div class="stat"><b id="rounds">0</b><span>rodadas</span></div><div class="stat"><b id="avg">—</b><span>média</span></div><div class="stat"><b id="seen">0</b><span>questões respondidas</span></div><div class="stat"><b id="errs">0</b><span>erros ativos</span></div></div><div id="hist" style="margin-top:16px"></div></div>
-</section>
-<section id="erros" class="hidden">
-<div class="card"><h2>Caderno de erros</h2><p class="muted">Cada erro entra aqui. Acerte a mesma questão em duas revisões diferentes para removê-la automaticamente.</p><div id="errList"></div><button class="btn" onclick="startErrors()">REVISAR ERROS AGORA</button><button class="btn alt" onclick="clearErrors()">ZERAR CADERNO DE ERROS</button></div>
-</section>
+<section id="desempenho" class="hidden"><div class="card"><h2>Desempenho</h2><div class="statrow"><div class="stat"><b id="rounds">0</b>rodadas</div><div class="stat"><b id="average">—</b>média</div><div class="stat"><b id="seen">0</b>respondidas</div><div class="stat"><b id="activeErrors">0</b>erros ativos</div></div><div id="history"></div></div></section>
+<section id="erros" class="hidden"><div class="card"><h2>Caderno de erros</h2><p class="muted">Errou: entra aqui. Acerte em duas revisões diferentes para remover automaticamente.</p><div id="errorList"></div><button class="btn" onclick="startErrors()">REVISAR ERROS</button><button class="btn alt" onclick="clearErrors()">ZERAR CADERNO</button></div></section>
 </div></main>
 <script>
 const Q=[
-{id:'n1',t:'Nacionalidade',q:'Um casal de turistas estrangeiros, que não está a serviço de seu país, tem um filho em Fortaleza. Segundo a Constituição, a criança é:',o:['Brasileira nata','Brasileira naturalizada','Estrangeira até completar 18 anos','Brasileira somente se os pais residirem no Brasil','Apátrida até opção posterior'],a:0,e:'Quem nasce no Brasil é brasileiro nato, salvo se os pais estrangeiros estiverem a serviço de seu país.'},
-{id:'n2',t:'Nacionalidade',q:'Nasceu no exterior, filho de mãe brasileira que estava a serviço da República Federativa do Brasil. Essa pessoa é:',o:['Brasileira nata','Brasileira naturalizada','Brasileira somente após residir no Brasil','Estrangeira até registro consular','Brasileira apenas por naturalização extraordinária'],a:0,e:'O nascimento no exterior não impede a nacionalidade originária quando pai ou mãe brasileiro estiver a serviço do Brasil.'},
-{id:'n3',t:'Nacionalidade',q:'Filho de pai brasileiro nasce no exterior, sem que o pai esteja a serviço do Brasil, e é registrado em repartição brasileira competente. Ele é:',o:['Brasileiro nato','Brasileiro naturalizado','Estrangeiro com direito automático a naturalização','Brasileiro somente aos 18 anos','Português equiparado'],a:0,e:'O registro em repartição brasileira competente é uma das hipóteses constitucionais de brasileiro nato nascido no exterior.'},
-{id:'n4',t:'Nacionalidade',q:'Para o originário de país de língua portuguesa, a Constituição exige para naturalização, na hipótese constitucional específica:',o:['Residência por 1 ano ininterrupto e idoneidade moral','Residência por 5 anos e ausência de condenação','Residência por 10 anos e emprego formal','Residência por 15 anos e idoneidade moral','Somente idoneidade moral'],a:0,e:'A Constituição prevê um ano de residência ininterrupta e idoneidade moral para originários de países de língua portuguesa.'},
-{id:'n5',t:'Nacionalidade',q:'Na naturalização extraordinária prevista na Constituição, exige-se, entre outros requisitos:',o:['Mais de 15 anos de residência ininterrupta, sem condenação penal, e requerimento','10 anos de residência e casamento com brasileiro','5 anos de residência e diploma universitário','1 ano de residência e idoneidade moral','20 anos de residência, independentemente de condenação'],a:0,e:'A regra constitucional é mais de 15 anos de residência ininterrupta, sem condenação penal e mediante requerimento.'},
-{id:'n6',t:'Nacionalidade',q:'Qual cargo NÃO é privativo de brasileiro nato?',o:['Senador da República','Presidente da República','Presidente da Câmara dos Deputados','Ministro do Supremo Tribunal Federal','Ministro da Defesa'],a:0,e:'Senador pode ser brasileiro naturalizado. A presidência do Senado, porém, é privativa de nato.'},
-{id:'n7',t:'Nacionalidade',q:'Um brasileiro naturalizado pode exercer qual dos cargos abaixo?',o:['Governador de Estado','Presidente da República','Vice-Presidente da República','Presidente do Senado Federal','Oficial das Forças Armadas'],a:0,e:'Governador não integra a lista constitucional de cargos privativos de brasileiros natos.'},
-{id:'n8',t:'Nacionalidade',q:'Sobre extradição, assinale a alternativa correta:',o:['Brasileiro nato não é extraditado; naturalizado pode sê-lo nas hipóteses constitucionais','Brasileiro nato pode ser extraditado por tráfico de drogas','Naturalizado nunca pode ser extraditado','Estrangeiro pode ser extraditado por crime político ou de opinião','Todo brasileiro pode ser extraditado por crime hediondo'],a:0,e:'Nato não é extraditado. Naturalizado pode ser extraditado por crime comum anterior à naturalização ou comprovado envolvimento com tráfico ilícito de entorpecentes, nos termos constitucionais.'},
-{id:'n9',t:'Nacionalidade',q:'Um brasileiro naturalizado praticou crime comum antes da naturalização. Em relação à extradição:',o:['A Constituição admite extradição nessa hipótese','A extradição é sempre proibida','Só seria possível se o crime fosse posterior','Só seria possível se houvesse perda prévia dos direitos políticos','Depende de ele ser senador'],a:0,e:'Crime comum praticado antes da naturalização é hipótese constitucional de extradição do naturalizado.'},
-{id:'n10',t:'Nacionalidade',q:'Depois da EC 131/2023, adquirir outra nacionalidade:',o:['Não provoca automaticamente a perda da nacionalidade brasileira','Sempre provoca perda imediata da brasileira','Só não provoca perda se a outra nacionalidade for portuguesa','Provoca suspensão dos direitos políticos por 8 anos','Transforma brasileiro nato em naturalizado'],a:0,e:'A aquisição de outra nacionalidade não gera, por si só, perda automática da nacionalidade brasileira.'},
-{id:'n11',t:'Nacionalidade',q:'O português com residência permanente no Brasil, havendo reciprocidade em favor de brasileiros:',o:['Pode receber direitos inerentes ao brasileiro, ressalvadas as exceções constitucionais','Torna-se automaticamente brasileiro nato','Torna-se automaticamente naturalizado','Pode exercer qualquer cargo privativo de nato','Perde a nacionalidade portuguesa'],a:0,e:'A equiparação prevista constitucionalmente não significa naturalização automática.'},
-{id:'n12',t:'Nacionalidade',q:'Qual afirmação está correta?',o:['A lei não pode criar distinções entre natos e naturalizados além das previstas na Constituição','Todo ministro de Estado deve ser brasileiro nato','Naturalizado não pode ser deputado federal','Brasileiro nato pode ser extraditado por crime comum anterior à maioridade','Naturalizado não pode ser prefeito'],a:0,e:'A Constituição reserva a si própria as distinções entre natos e naturalizados.'},
+{id:'N1',t:'Nacionalidade',s:'Considerando a nacionalidade brasileira, julgue os itens e marque a opção correta.',i:[
+'I - É brasileiro nato quem nasce no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país.',
+'II - É brasileiro nato o nascido no estrangeiro de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil.',
+'III - É brasileiro nato o nascido no estrangeiro de pai brasileiro ou mãe brasileira, desde que seja registrado em repartição brasileira competente.',
+'IV - Somente quem nasce em território brasileiro pode ser considerado brasileiro nato.',
+'V - Lei ordinária pode criar novas distinções entre brasileiros natos e naturalizados.'
+],o:['São verdadeiros somente os itens I, II e III.','São verdadeiros somente os itens I, III e IV.','São falsos somente os itens I e II.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'I, II e III estão de acordo com o art. 12. IV é falsa porque há natos nascidos no exterior. V é falsa porque a Constituição não admite distinções além das que ela própria estabelece.'},
 
-{id:'d1',t:'Direitos Políticos',q:'Qual grupo possui voto facultativo?',o:['Analfabetos, maiores de 70 anos e maiores de 16 e menores de 18 anos','Todos os maiores de 60 anos','Estrangeiros residentes e conscritos','Somente analfabetos','Maiores de 65 anos e menores de 21 anos'],a:0,e:'Art. 14, §1º: voto facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18.'},
-{id:'d2',t:'Direitos Políticos',q:'Durante o serviço militar obrigatório, o conscrito é:',o:['Inalistável','Eleitor obrigatório','Elegível para vereador','Eleitor facultativo','Elegível se tiver 18 anos'],a:0,e:'Estrangeiros e conscritos, durante o serviço militar obrigatório, não podem alistar-se como eleitores.'},
-{id:'d3',t:'Direitos Políticos',q:'Qual NÃO é condição constitucional de elegibilidade?',o:['Candidatura avulsa autorizada pela Justiça Eleitoral','Nacionalidade brasileira','Pleno exercício dos direitos políticos','Alistamento eleitoral','Filiação partidária'],a:0,e:'A Constituição exige filiação partidária; não há candidatura avulsa no modelo constitucional brasileiro.'},
-{id:'d4',t:'Direitos Políticos',q:'As idades mínimas corretas são:',o:['Presidente 35; Governador 30; Prefeito 21; Vereador 18','Presidente 40; Governador 35; Prefeito 21; Vereador 18','Presidente 35; Governador 30; Prefeito 25; Vereador 21','Presidente 30; Governador 30; Prefeito 21; Vereador 18','Presidente 35; Governador 25; Prefeito 21; Vereador 16'],a:0,e:'Macete: 35 – 30 – 21 – 18.'},
-{id:'d5',t:'Direitos Políticos',q:'Um governador em primeiro mandato pretende disputar a própria reeleição. Ele:',o:['Pode concorrer sem renunciar ao mandato apenas para esse fim','Precisa renunciar 6 meses antes','Precisa renunciar 3 meses antes','Não pode concorrer consecutivamente','Precisa licença do Senado'],a:0,e:'A desincompatibilização de seis meses do §6º é exigida para concorrer a outro cargo, não para disputar a própria reeleição.'},
-{id:'d6',t:'Direitos Políticos',q:'Um prefeito pretende concorrer a deputado federal. Pela regra constitucional aplicável aos chefes do Executivo, deverá:',o:['Renunciar ao mandato até 6 meses antes da eleição','Apenas licenciar-se 30 dias antes','Renunciar no dia do registro','Permanecer no cargo até a diplomação','Renunciar somente se eleito'],a:0,e:'Presidente, governadores e prefeitos devem renunciar até seis meses antes para concorrer a outros cargos.'},
-{id:'d7',t:'Direitos Políticos',q:'A inelegibilidade reflexa do art. 14, §7º, alcança, em regra:',o:['Cônjuge e parentes consanguíneos ou afins até o segundo grau ou por adoção, na circunscrição do titular','Somente o cônjuge','Parentes até o quarto grau em todo o país','Apenas parentes consanguíneos de primeiro grau','Qualquer pessoa que more com o titular'],a:0,e:'A regra alcança cônjuge e parentes até segundo grau, consanguíneos ou afins, ou por adoção, na circunscrição do chefe do Executivo.'},
-{id:'d8',t:'Direitos Políticos',q:'Militar alistável com mais de 10 anos de serviço, se eleito:',o:['Passa à inatividade no ato da diplomação','É demitido no registro da candidatura','Passa à inatividade somente na posse','Permanece obrigatoriamente na ativa durante o mandato','É inalistável'],a:0,e:'Com mais de 10 anos, será agregado pela autoridade superior e, se eleito, passará à inatividade no ato da diplomação.'},
-{id:'d9',t:'Direitos Políticos',q:'A AIME pode ser proposta, segundo o texto constitucional, no prazo de:',o:['15 dias contados da diplomação','15 dias contados da posse','30 dias da eleição','10 dias do registro','1 ano da diplomação'],a:0,e:'A ação de impugnação de mandato eletivo pode ser proposta em 15 dias da diplomação.'},
-{id:'d10',t:'Direitos Políticos',q:'A Constituição afirma que a cassação de direitos políticos é:',o:['Vedada, admitindo-se perda ou suspensão apenas nas hipóteses constitucionais','Permitida livremente por lei ordinária','Obrigatória após qualquer condenação','Permitida por decreto do Executivo','Permitida pelo partido político'],a:0,e:'O art. 15 veda a cassação e disciplina hipóteses de perda ou suspensão.'},
-{id:'d11',t:'Direitos Políticos',q:'Uma lei que altera o processo eleitoral entra em vigor 6 meses antes da eleição. Em regra:',o:['Entra em vigor na publicação, mas não se aplica à eleição que ocorra até um ano de sua vigência','Só entra em vigor após um ano','Aplica-se imediatamente à eleição','É automaticamente nula','Só vale se o TSE autorizar'],a:0,e:'Art. 16: vigência imediata não significa aplicação à eleição realizada até um ano da entrada em vigor.'},
-{id:'d12',t:'Direitos Políticos',q:'Plebiscito e referendo diferenciam-se porque:',o:['Plebiscito é consulta prévia e referendo é consulta posterior','Plebiscito é posterior e referendo é prévio','Ambos são sempre posteriores','Plebiscito escolhe candidatos e referendo cria partidos','Referendo só existe em municípios'],a:0,e:'Macete: plebiscito = prévio; referendo = posterior.'},
-{id:'d13',t:'Direitos Políticos',q:'Na iniciativa popular federal, o projeto é apresentado à Câmara dos Deputados e exige, no mínimo:',o:['1% do eleitorado nacional, em pelo menos 5 Estados, com 0,3% dos eleitores de cada um deles','5% do eleitorado nacional em 3 Estados','0,5% do eleitorado nacional sem distribuição territorial','10% do eleitorado nacional','1% do eleitorado de um único Estado'],a:0,e:'A fórmula constitucional é 1% – 5 Estados – 0,3% em cada um deles.'},
-{id:'d14',t:'Direitos Políticos',q:'Qual cargo é eleito pelo sistema majoritário?',o:['Senador','Vereador','Deputado federal','Deputado estadual','Deputado distrital'],a:0,e:'Senadores são eleitos pelo sistema majoritário; deputados e vereadores, pelo proporcional.'},
-{id:'d15',t:'Direitos Políticos',q:'O analfabeto:',o:['Pode votar facultativamente, mas é inelegível','É inalistável','Pode ser vereador, mas não prefeito','Tem voto obrigatório','Só pode votar após os 70 anos'],a:0,e:'O analfabeto é alistável com voto facultativo, porém inelegível.'},
+{id:'N2',t:'Nacionalidade',s:'Sobre naturalização e cargos políticos, analise os itens.',i:[
+'I - Aos originários de países de língua portuguesa exige-se, na hipótese constitucional, residência por um ano ininterrupto e idoneidade moral.',
+'II - A naturalização extraordinária exige mais de quinze anos de residência ininterrupta no Brasil, ausência de condenação penal e requerimento.',
+'III - Português com residência permanente no Brasil torna-se automaticamente brasileiro naturalizado.',
+'IV - Brasileiro naturalizado pode exercer o cargo de Governador de Estado.',
+'V - Brasileiro naturalizado pode exercer a Presidência da República.'
+],o:['São verdadeiros somente os itens I, II e IV.','São verdadeiros somente os itens II, III e V.','São falsos somente os itens III e V.','São verdadeiros somente os itens I e III.','N.D.A.'],a:0,e:'I, II e IV são verdadeiros. A equiparação do português não é naturalização automática, e a Presidência da República é cargo privativo de brasileiro nato.'},
 
-{id:'p1',t:'Partidos Políticos',q:'Os partidos políticos são pessoas jurídicas de:',o:['Direito privado','Direito público interno','Direito público externo','Direito administrativo especial','Natureza sem personalidade jurídica'],a:0,e:'Partidos políticos têm personalidade jurídica de direito privado.'},
-{id:'p2',t:'Partidos Políticos',q:'Entre os preceitos constitucionais dos partidos políticos está:',o:['Caráter nacional','Caráter obrigatoriamente estadual','Subordinação ao Poder Executivo','Recebimento livre de recursos de governos estrangeiros','Organização paramilitar autorizada'],a:0,e:'O art. 17 exige caráter nacional e veda subordinação ou recursos de governos estrangeiros.'},
-{id:'p3',t:'Partidos Políticos',q:'Quanto a recursos de entidades ou governos estrangeiros, a Constituição:',o:['Veda seu recebimento pelos partidos políticos','Permite sem limites','Permite apenas em eleições municipais','Permite com autorização do Congresso','Exige divisão igual entre todos os partidos'],a:0,e:'O art. 17 veda recebimento de recursos financeiros de entidade ou governo estrangeiros ou subordinação a eles.'},
-{id:'p4',t:'Partidos Políticos',q:'A sequência correta para o partido político é, em linhas gerais:',o:['Adquirir personalidade jurídica na forma da lei civil e depois registrar seu estatuto no TSE','Registrar no TSE e só depois adquirir personalidade civil','Registrar exclusivamente no Congresso Nacional','Registrar apenas no STF','Registrar apenas no TRE do Estado de origem'],a:0,e:'A Constituição prevê aquisição da personalidade jurídica na forma da lei civil e, depois, registro do estatuto no TSE.'},
-{id:'p5',t:'Partidos Políticos',q:'A autonomia partidária:',o:['Existe para definir estrutura, organização e funcionamento, respeitada a Constituição e a lei','É absoluta e permite descumprir a Constituição','Permite criar organização paramilitar','Elimina a prestação de contas à Justiça Eleitoral','Permite partido de caráter apenas municipal'],a:0,e:'A autonomia é ampla, mas não afasta os limites constitucionais.'},
-{id:'p6',t:'Partidos Políticos',q:'Após a EC 97/2017, coligações partidárias são admitidas:',o:['Nas eleições majoritárias, sendo vedadas nas proporcionais','Somente nas proporcionais','Em qualquer eleição sem restrição','Somente para vereador','Apenas para deputado federal'],a:0,e:'Coligação é permitida para eleições majoritárias e vedada nas proporcionais.'},
-{id:'p7',t:'Partidos Políticos',q:'Sobre federação partidária, assinale a correta:',o:['É instituto diferente de coligação e pressupõe atuação conjunta duradoura, conforme a lei','Só pode existir por um turno eleitoral','É proibida em eleições proporcionais','Não possui abrangência nacional','Dura apenas até a diplomação'],a:0,e:'Federação não se confunde com coligação e possui compromisso de atuação conjunta duradoura nos termos legais.'},
-{id:'p8',t:'Partidos Políticos',q:'Qual eleito pode estar sujeito à perda do mandato por desfiliação partidária sem justa causa ou anuência, segundo a regra de fidelidade aplicável ao sistema proporcional?',o:['Vereador','Presidente da República','Governador','Prefeito','Senador'],a:0,e:'A fidelidade com perda de mandato alcança eleitos pelo sistema proporcional, como vereadores e deputados.'},
-{id:'p9',t:'Partidos Políticos',q:'Um senador muda de partido durante o mandato. Quanto à fidelidade partidária:',o:['A regra de perda do mandato por desfiliação aplicada aos cargos proporcionais não incide sobre senador','Perde automaticamente o mandato','Só mantém o mandato se o governador autorizar','Precisa disputar nova eleição em 30 dias','Perde o mandato porque todo cargo eletivo pertence ao partido'],a:0,e:'Senador é eleito pelo sistema majoritário; a perda por desfiliação tratada para mandatos proporcionais não se aplica da mesma forma.'},
-{id:'p10',t:'Partidos Políticos',q:'A Constituição permite que partido político utilize organização paramilitar?',o:['Não, é vedado','Sim, se prevista no estatuto','Sim, para proteger sedes partidárias','Sim, com autorização do TSE','Somente durante campanha'],a:0,e:'A Constituição proíbe a utilização de organização paramilitar pelos partidos.'},
-{id:'p11',t:'Partidos Políticos',q:'Os partidos políticos devem prestar contas:',o:['À Justiça Eleitoral','Somente à Receita Federal','Ao Supremo Tribunal Federal','Ao Presidente da República','Aos governos estaduais'],a:0,e:'A prestação de contas à Justiça Eleitoral é preceito constitucional do art. 17.'},
-{id:'p12',t:'Partidos Políticos',q:'Sobre criação, fusão, incorporação e extinção de partidos, a Constituição estabelece que:',o:['São livres, observados os princípios e requisitos constitucionais','Dependem de autorização do Presidente da República','Só a fusão é permitida','A criação depende de lei complementar específica para cada partido','A extinção depende de plebiscito nacional'],a:0,e:'Há liberdade partidária, mas subordinada à soberania nacional, regime democrático, pluripartidarismo e direitos fundamentais.'}
+{id:'N3',t:'Nacionalidade',s:'Assinale a sequência correta de V ou F sobre extradição.',i:[
+'1 - Brasileiro nato pode ser extraditado em caso de comprovado envolvimento com tráfico ilícito de entorpecentes.',
+'2 - Brasileiro naturalizado pode ser extraditado por crime comum praticado antes da naturalização.',
+'3 - Brasileiro naturalizado pode ser extraditado por comprovado envolvimento com tráfico ilícito de entorpecentes, na forma constitucional.',
+'4 - Estrangeiro pode ser extraditado por crime político ou de opinião.',
+'5 - Brasileiro naturalizado pode ser extraditado por qualquer crime comum praticado depois da naturalização.'
+],o:['F, V, V, F, F.','V, V, F, F, V.','F, F, V, V, F.','V, F, V, F, V.','N.D.A.'],a:0,e:'Nato não é extraditado. Naturalizado admite extradição por crime comum anterior à naturalização e, na hipótese constitucional, por tráfico. Estrangeiro não é extraditado por crime político ou de opinião.'},
+
+{id:'N4',t:'Nacionalidade',s:'Considerando a perda da nacionalidade após a EC 131/2023, julgue.',i:[
+'I - A aquisição voluntária de outra nacionalidade provoca automaticamente a perda da nacionalidade brasileira.',
+'II - A naturalização pode ser cancelada por sentença judicial nas hipóteses constitucionais.',
+'III - O brasileiro pode formular pedido expresso de perda da nacionalidade, desde que isso não gere apatridia.',
+'IV - A renúncia à nacionalidade brasileira originária impede para sempre sua reaquisição.',
+'V - A naturalização pode ser cancelada definitivamente por simples ato administrativo, sem decisão judicial.'
+],o:['São verdadeiros somente os itens II e III.','São verdadeiros somente os itens I, II e V.','São falsos somente os itens IV e V.','São verdadeiros os itens I, III e IV.','N.D.A.'],a:0,e:'A aquisição de outra nacionalidade não causa perda automática. A Constituição prevê cancelamento judicial da naturalização e pedido expresso de perda sem apatridia. A reaquisição da originária não é proibida para sempre.'},
+
+{id:'N5',t:'Nacionalidade',s:'Sobre cargos privativos de brasileiro nato, julgue.',i:[
+'I - Presidente e Vice-Presidente da República.',
+'II - Presidente da Câmara dos Deputados.',
+'III - Presidente do Senado Federal.',
+'IV - Senador da República.',
+'V - Governador de Estado.'
+],o:['São verdadeiros somente os itens I, II e III.','São verdadeiros somente os itens I, IV e V.','São verdadeiros todos os itens.','São falsos somente os itens II e III.','N.D.A.'],a:0,e:'Ser senador ou governador não é privativo de nato; presidir o Senado é.'},
+
+{id:'N6',t:'Nacionalidade',s:'Ainda sobre cargos privativos de brasileiros natos, analise.',i:[
+'I - Ministro do Supremo Tribunal Federal.',
+'II - Ministro do Superior Tribunal de Justiça.',
+'III - Membro da carreira diplomática.',
+'IV - Oficial das Forças Armadas.',
+'V - Ministro de Estado da Defesa.'
+],o:['São verdadeiros somente os itens I, III, IV e V.','São verdadeiros somente os itens I e II.','São verdadeiros todos os itens.','São falsos somente os itens III e V.','N.D.A.'],a:0,e:'STJ não é cargo privativo de nato. STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa estão na lista constitucional.'},
+
+{id:'N7',t:'Nacionalidade',s:'Julgue as afirmações sobre diferenças entre natos e naturalizados.',i:[
+'I - Lei infraconstitucional pode criar livremente distinções entre brasileiros natos e naturalizados.',
+'II - As vagas de cidadãos no Conselho da República previstas na Constituição são reservadas a brasileiros natos, observada a idade constitucional.',
+'III - A Constituição estabelece regra específica de nacionalidade para propriedade de empresa jornalística e de radiodifusão.',
+'IV - Brasileiro naturalizado pode ser Senador da República.',
+'V - Brasileiro naturalizado não pode ser Deputado Federal.'
+],o:['São verdadeiros somente os itens II, III e IV.','São verdadeiros somente os itens I, II e V.','São falsos somente os itens I e II.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'A lei não pode inventar distinções fora da Constituição. Naturalizado pode ser senador e deputado; a restrição é para a Presidência do Senado, não para o mandato de senador.'},
+
+{id:'N8',t:'Nacionalidade',s:'Um filho de brasileira nasce no exterior, sem que a mãe esteja a serviço do Brasil e sem registro em repartição brasileira. Julgue.',i:[
+'I - Poderá ser brasileiro nato se vier a residir no Brasil e, depois de atingida a maioridade, optar pela nacionalidade brasileira.',
+'II - A opção constitucional pela nacionalidade pode ser validamente concluída antes da maioridade.',
+'III - Registro em repartição brasileira e opção posterior são requisitos sempre cumulativos.',
+'IV - A regra se aplica tanto ao filho de pai brasileiro quanto ao filho de mãe brasileira.',
+'V - Registro em qualquer repartição estrangeira equivale ao registro em repartição brasileira competente.'
+],o:['São verdadeiros somente os itens I e IV.','São verdadeiros somente os itens I, II e III.','São falsos somente os itens IV e V.','São verdadeiros os itens II, III e V.','N.D.A.'],a:0,e:'Residência no Brasil + opção após a maioridade é uma via alternativa ao registro em repartição brasileira competente.'},
+
+{id:'N9',t:'Nacionalidade',s:'Sobre a situação constitucional dos portugueses, julgue.',i:[
+'I - Aos portugueses com residência permanente no País, havendo reciprocidade em favor de brasileiros, podem ser atribuídos direitos inerentes ao brasileiro, ressalvadas as exceções constitucionais.',
+'II - Essa regra transforma automaticamente o português em brasileiro nato.',
+'III - Essa regra transforma automaticamente o português em brasileiro naturalizado.',
+'IV - A equiparação não elimina as exceções expressamente previstas na Constituição.',
+'V - A reciprocidade é irrelevante para a aplicação dessa regra.'
+],o:['São verdadeiros somente os itens I e IV.','São verdadeiros somente os itens I, II e V.','São verdadeiros somente os itens II e III.','São falsos somente os itens I e IV.','N.D.A.'],a:0,e:'A chamada equiparação não é naturalização automática e depende de reciprocidade, preservadas as exceções constitucionais.'},
+
+{id:'N10',t:'Nacionalidade',s:'Caso Lucas: nasceu no exterior, filho de mãe brasileira não a serviço do Brasil; depois da maioridade veio residir no Brasil e optou pela nacionalidade. Anos depois adquiriu outra nacionalidade. Julgue.',i:[
+'I - Atendidos os requisitos constitucionais da residência e opção, Lucas é brasileiro nato.',
+'II - A simples aquisição posterior de outra nacionalidade não elimina automaticamente a nacionalidade brasileira.',
+'III - O pedido expresso de perda pode ser admitido desde que não resulte em apatridia.',
+'IV - A perda por pedido expresso não impede necessariamente futura reaquisição da nacionalidade brasileira originária, nos termos da lei.',
+'V - Lucas é obrigatoriamente brasileiro naturalizado, porque nasceu no exterior.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens II e V.','São falsos somente os itens I e V.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'O nascimento no exterior não impede a condição de nato quando preenchida a hipótese constitucional. A EC 131/2023 mudou a antiga lógica da perda automática por aquisição de outra nacionalidade.'},
+
+{id:'D1',t:'Direitos Políticos',s:'Sobre alistamento eleitoral e voto, julgue.',i:[
+'I - O voto é obrigatório, em regra, para os maiores de dezoito anos, ressalvadas as hipóteses constitucionais de facultatividade.',
+'II - O voto é facultativo para maiores de dezesseis e menores de dezoito anos.',
+'III - O voto é facultativo para maiores de setenta anos.',
+'IV - O voto é facultativo para analfabetos.',
+'V - Os conscritos, durante o serviço militar obrigatório, podem alistar-se normalmente.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens II, IV e V.','São verdadeiros todos os itens.','São falsos somente os itens I e V.','N.D.A.'],a:0,e:'Conscritos são inalistáveis durante o serviço militar obrigatório. As demais afirmativas reproduzem o núcleo do art. 14, §1º e §2º.'},
+
+{id:'D2',t:'Direitos Políticos',s:'Considerando as condições constitucionais de elegibilidade, julgue.',i:[
+'I - Nacionalidade brasileira.',
+'II - Pleno exercício dos direitos políticos.',
+'III - Alistamento eleitoral.',
+'IV - Domicílio eleitoral na circunscrição.',
+'V - É admitida candidatura avulsa quando o candidato obtiver número mínimo de assinaturas.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens I, III e V.','São verdadeiros todos os itens.','São falsos somente os itens II e IV.','N.D.A.'],a:0,e:'A Constituição exige também filiação partidária; não existe candidatura avulsa no modelo constitucional brasileiro.'},
+
+{id:'D3',t:'Direitos Políticos',s:'Sobre as idades mínimas para elegibilidade, analise.',i:[
+'I - Presidente, Vice-Presidente da República e Senador: 35 anos.',
+'II - Governador e Vice-Governador: 30 anos.',
+'III - Deputado Federal, Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz: 21 anos.',
+'IV - Vereador: 18 anos.',
+'V - Senador: 30 anos.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens II, III e V.','São falsos somente os itens I e IV.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'Macete: 35 – 30 – 21 – 18. A armadilha do item V troca 35 por 30.'},
+
+{id:'D4',t:'Direitos Políticos',s:'Sobre reeleição e desincompatibilização, julgue.',i:[
+'I - Governador em primeiro mandato pode disputar uma reeleição consecutiva sem renunciar apenas por esse motivo.',
+'II - Governador que pretenda concorrer a Senador deve renunciar ao mandato até seis meses antes do pleito.',
+'III - Deputados só podem disputar uma única reeleição consecutiva.',
+'IV - Presidente da República pode ser reeleito para um único período subsequente, observada a regra constitucional.',
+'V - A regra constitucional de reeleição alcança também quem houver sucedido ou substituído o chefe do Executivo no curso do mandato.'
+],o:['São verdadeiros somente os itens I, II, IV e V.','São verdadeiros somente os itens I e III.','São falsos somente os itens IV e V.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'A limitação de uma reeleição subsequente é dos chefes do Executivo. Deputados não têm essa limitação constitucional.'},
+
+{id:'D5',t:'Direitos Políticos',s:'Sobre inelegibilidades, julgue.',i:[
+'I - Inalistáveis e analfabetos são inelegíveis.',
+'II - A inelegibilidade reflexa alcança, em regra, cônjuge e parentes até o segundo grau na circunscrição do chefe do Executivo.',
+'III - A inelegibilidade reflexa alcança parentes até o terceiro grau.',
+'IV - A inelegibilidade reflexa de um Prefeito produz, automaticamente, efeitos em todo o território nacional.',
+'V - A Constituição ressalva a hipótese de titular de mandato eletivo e candidato à reeleição.'
+],o:['São verdadeiros somente os itens I, II e V.','São verdadeiros somente os itens I, III e IV.','São verdadeiros todos os itens.','São falsos somente os itens I e V.','N.D.A.'],a:0,e:'A pegadinha é o grau e a circunscrição: até segundo grau, na área de jurisdição do titular, com a ressalva constitucional da reeleição.'},
+
+{id:'D6',t:'Direitos Políticos',s:'Quanto ao militar alistável candidato, julgue.',i:[
+'I - Se contar menos de dez anos de serviço, deverá afastar-se da atividade.',
+'II - Se contar mais de dez anos de serviço, será agregado pela autoridade superior.',
+'III - Se eleito e contar mais de dez anos de serviço, passará automaticamente à inatividade no ato da diplomação.',
+'IV - O conscrito durante o serviço militar obrigatório é normalmente elegível, desde que tenha 18 anos.',
+'V - O militar da ativa deve cumprir, em qualquer caso, a mesma filiação partidária prévia de seis meses exigida do candidato civil.'
+],o:['São verdadeiros somente os itens I, II e III.','São verdadeiros somente os itens I, III e V.','São verdadeiros todos os itens.','São falsos somente os itens II e IV.','N.D.A.'],a:0,e:'A prova costuma trocar diplomação por posse. Conscrito é inalistável. O militar da ativa possui disciplina especial quanto à filiação partidária.'},
+
+{id:'D7',t:'Direitos Políticos',s:'Sobre a Ação de Impugnação de Mandato Eletivo, julgue.',i:[
+'I - O prazo constitucional é de quinze dias contados da diplomação.',
+'II - Pode fundamentar-se em abuso do poder econômico, corrupção ou fraude.',
+'III - Tramita em segredo de justiça.',
+'IV - É proposta perante a Justiça Eleitoral.',
+'V - O prazo constitucional é de quinze dias contados da posse.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens II e V.','São falsos somente os itens I e III.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'A pegadinha clássica é trocar diplomação por posse.'},
+
+{id:'D8',t:'Direitos Políticos',s:'Considerando o art. 15 da Constituição em seu texto atual, julgue.',i:[
+'I - É vedada a cassação de direitos políticos.',
+'II - Condenação criminal transitada em julgado pode suspender direitos políticos enquanto durarem seus efeitos.',
+'III - A prisão provisória, durante o período de recolhimento, consta atualmente como hipótese constitucional de perda ou suspensão dos direitos políticos.',
+'IV - Improbidade administrativa figura entre as hipóteses constitucionais.',
+'V - Qualquer dívida civil autoriza suspensão de direitos políticos.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens I, III e V.','São falsos somente os itens II e IV.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'O item III reflete a alteração muito recente da EC 142/2026. Dívida civil comum não é hipótese do art. 15.'},
+
+{id:'D9',t:'Direitos Políticos',s:'Sobre o princípio da anterioridade eleitoral do art. 16, julgue.',i:[
+'I - A lei que altera o processo eleitoral entra em vigor na data de sua publicação.',
+'II - Essa lei não se aplica à eleição que ocorra até um ano da data de sua vigência.',
+'III - A lei somente entra em vigor um ano depois de publicada.',
+'IV - A aprovação da lei menos de um ano antes da eleição torna a lei automaticamente inconstitucional.',
+'V - Vigência e aplicabilidade à eleição são conceitos que não devem ser confundidos.'
+],o:['São verdadeiros somente os itens I, II e V.','São verdadeiros somente os itens I, III e IV.','São verdadeiros todos os itens.','São falsos somente os itens I e II.','N.D.A.'],a:0,e:'A lei entra em vigor; o que fica impedido é sua aplicação à eleição dentro do período constitucional.'},
+
+{id:'D10',t:'Direitos Políticos',s:'Sobre exercício direto da soberania popular, analise.',i:[
+'I - Plebiscito é consulta realizada previamente à decisão.',
+'II - Referendo é consulta realizada posteriormente, para confirmação ou rejeição.',
+'III - Na iniciativa popular federal, exige-se no mínimo 1% do eleitorado nacional, distribuído por pelo menos cinco Estados, com não menos de 0,3% dos eleitores de cada um deles.',
+'IV - O projeto de iniciativa popular federal é apresentado diretamente ao Senado Federal.',
+'V - Plebiscito, referendo e iniciativa popular são instrumentos previstos no art. 14.'
+],o:['São verdadeiros somente os itens I, II, III e V.','São verdadeiros somente os itens II, III e IV.','São falsos somente os itens I e V.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'A iniciativa popular federal é apresentada à Câmara dos Deputados, não ao Senado.'},
+
+{id:'P1',t:'Partidos Políticos',s:'Considerando o art. 17 da Constituição, julgue.',i:[
+'I - Partido político é pessoa jurídica de direito privado.',
+'II - Os partidos devem possuir caráter nacional.',
+'III - É permitido receber recursos financeiros de governos estrangeiros, desde que declarados à Justiça Eleitoral.',
+'IV - Os partidos devem prestar contas à Justiça Eleitoral.',
+'V - É permitida organização paramilitar quando prevista no estatuto partidário.'
+],o:['São verdadeiros somente os itens I, II e IV.','São verdadeiros somente os itens I, III e V.','São verdadeiros todos os itens.','São falsos somente os itens I e IV.','N.D.A.'],a:0,e:'A Constituição veda recursos/subordinação estrangeira e veda organização paramilitar.'},
+
+{id:'P2',t:'Partidos Políticos',s:'Sobre personalidade jurídica e registro dos partidos, analise.',i:[
+'I - O partido adquire personalidade jurídica na forma da lei civil.',
+'II - Após adquirir personalidade jurídica, registra seu estatuto no Tribunal Superior Eleitoral.',
+'III - O registro do estatuto no TSE é que, por si só, cria a personalidade jurídica civil do partido.',
+'IV - O caráter nacional é exigência constitucional.',
+'V - A Constituição autoriza partido de caráter exclusivamente municipal.'
+],o:['São verdadeiros somente os itens I, II e IV.','São verdadeiros somente os itens II, III e V.','São verdadeiros todos os itens.','São falsos somente os itens I e IV.','N.D.A.'],a:0,e:'A ordem é importante: personalidade na forma da lei civil; depois, registro do estatuto no TSE.'},
+
+{id:'P3',t:'Partidos Políticos',s:'Sobre autonomia partidária e coligações, julgue.',i:[
+'I - Os partidos têm autonomia para definir estrutura interna, organização e funcionamento.',
+'II - Podem estabelecer regras de disciplina e fidelidade partidária, respeitados os limites constitucionais e legais.',
+'III - A autonomia partidária permite afastar proibição expressa da Constituição.',
+'IV - Coligações são admitidas nas eleições majoritárias.',
+'V - Coligações partidárias são vedadas nas eleições proporcionais.'
+],o:['São verdadeiros somente os itens I, II, IV e V.','São verdadeiros somente os itens I, III e IV.','São verdadeiros todos os itens.','São falsos somente os itens II e V.','N.D.A.'],a:0,e:'Autonomia não é poder para contrariar a Constituição. A pegadinha principal é majoritária x proporcional.'},
+
+{id:'P4',t:'Partidos Políticos',s:'Julgue as situações sobre coligações partidárias.',i:[
+'I - Partido pode integrar coligação para a eleição de Presidente da República.',
+'II - Partido pode integrar coligação para a eleição de Governador.',
+'III - Partido pode integrar coligação para a eleição de Deputado Federal.',
+'IV - Partido pode integrar coligação para a eleição de Vereador.',
+'V - A autonomia partidária deve respeitar a vedação constitucional às coligações proporcionais.'
+],o:['São verdadeiros somente os itens I, II e V.','São verdadeiros somente os itens I, III e IV.','São verdadeiros todos os itens.','São falsos somente os itens II e V.','N.D.A.'],a:0,e:'Presidente e governador são majoritários. Deputado e vereador são proporcionais.'},
+
+{id:'P5',t:'Partidos Políticos',s:'Sobre fidelidade partidária, julgue.',i:[
+'I - Deputado Federal que se desliga do partido pelo qual foi eleito pode perder o mandato, ressalvadas as hipóteses constitucionais e legais.',
+'II - Vereador pode estar sujeito à mesma regra de fidelidade aplicável aos eleitos pelo sistema proporcional.',
+'III - Governador perde automaticamente o mandato ao mudar de partido.',
+'IV - Senador perde automaticamente o mandato ao mudar de partido pela mesma regra do sistema proporcional.',
+'V - A disciplina constitucional específica de perda do mandato por desfiliação alcança Deputados e Vereadores.'
+],o:['São verdadeiros somente os itens I, II e V.','São verdadeiros somente os itens I, III e IV.','São verdadeiros todos os itens.','São falsos somente os itens II e V.','N.D.A.'],a:0,e:'A regra constitucional destacada incide sobre mandatos proporcionais: deputados e vereadores, com exceções de anuência/justa causa.'},
+
+{id:'P6',t:'Partidos Políticos',s:'Assinale a sequência correta de V ou F.',i:[
+'1 - É livre a criação de partidos, respeitados os limites constitucionais.',
+'2 - A fusão e a incorporação de partidos dependem de autorização prévia do Presidente da República.',
+'3 - O regime democrático deve ser resguardado pelos partidos.',
+'4 - O pluripartidarismo é valor constitucional a ser preservado.',
+'5 - Partido político pode manter organização paramilitar apenas para segurança interna.'
+],o:['V, F, V, V, F.','V, V, V, F, F.','F, V, F, V, V.','V, F, F, V, V.','N.D.A.'],a:0,e:'Criação/fusão/incorporação/extinção são livres dentro dos limites constitucionais; organização paramilitar é vedada.'},
+
+{id:'P7',t:'Partidos Políticos',s:'Sobre recursos e subordinação estrangeira, julgue.',i:[
+'I - É vedado ao partido receber recursos financeiros de entidade estrangeira.',
+'II - É vedado ao partido receber recursos financeiros de governo estrangeiro.',
+'III - É vedada a subordinação do partido a entidade ou governo estrangeiro.',
+'IV - A vedação deixa de existir se o recurso for informado na prestação de contas.',
+'V - A prestação de contas dos partidos é feita à Justiça Eleitoral.'
+],o:['São verdadeiros somente os itens I, II, III e V.','São verdadeiros somente os itens II e IV.','São falsos somente os itens I e V.','São verdadeiros todos os itens.','N.D.A.'],a:0,e:'Declarar o recurso não torna lícito aquilo que a Constituição proíbe.'},
+
+{id:'P8',t:'Partidos Políticos',s:'Carlos é Governador e migra de partido. O novo partido pretende formar coligação para Governador e também para Deputados Estaduais. Julgue.',i:[
+'I - A coligação para Governador é compatível com a regra constitucional por se tratar de eleição majoritária.',
+'II - A coligação para Deputados Estaduais é vedada por se tratar de eleição proporcional.',
+'III - Carlos perde automaticamente o mandato de Governador apenas por mudar de partido, pela mesma regra dos deputados.',
+'IV - A regra de perda de mandato por desfiliação prevista para eleitos pelo sistema proporcional não se aplica do mesmo modo ao Governador.',
+'V - A autonomia partidária permite afastar a proibição de coligação proporcional.'
+],o:['São verdadeiros somente os itens I, II e IV.','São verdadeiros somente os itens I, III e V.','São verdadeiros todos os itens.','São falsos somente os itens I e IV.','N.D.A.'],a:0,e:'Essa questão reproduz a lógica do caso subjetivo: majoritária pode coligar; proporcional não; Governador não perde o mandato pela regra específica dos proporcionais.'},
+
+{id:'P9',t:'Partidos Políticos',s:'Sobre federação partidária e coligação, analise.',i:[
+'I - Federação partidária e coligação são institutos diferentes.',
+'II - Os partidos reunidos em federação assumem compromisso de atuação conjunta duradoura nos termos legais.',
+'III - Federação equivale a coligação proporcional temporária e existe somente até a diplomação.',
+'IV - Federação possui abrangência nacional, conforme a legislação partidária.',
+'V - A existência de federações revogou a proibição constitucional de coligações proporcionais.'
+],o:['São verdadeiros somente os itens I, II e IV.','São verdadeiros somente os itens II, III e V.','São verdadeiros todos os itens.','São falsos somente os itens I e IV.','N.D.A.'],a:0,e:'Federação é diferente da antiga coligação proporcional e não elimina a vedação constitucional às coligações proporcionais.'},
+
+{id:'P10',t:'Partidos Políticos',s:'Sobre a liberdade partidária prevista no art. 17, julgue.',i:[
+'I - A criação de partidos deve resguardar a soberania nacional.',
+'II - A criação de partidos deve respeitar o regime democrático.',
+'III - A criação de partidos deve respeitar o pluripartidarismo.',
+'IV - A criação de partidos deve resguardar os direitos fundamentais da pessoa humana.',
+'V - Cumpridos esses requisitos, é constitucional partido com caráter exclusivamente estadual.'
+],o:['São verdadeiros somente os itens I, II, III e IV.','São verdadeiros somente os itens II, IV e V.','São verdadeiros todos os itens.','São falsos somente os itens I e III.','N.D.A.'],a:0,e:'Além desses valores, o art. 17 exige caráter nacional; portanto, partido exclusivamente estadual não atende ao texto constitucional.'}
 ];
 
-const LS={hist:'dc_hist_v2',errs:'dc_errs_v2',seen:'dc_seen_v2'};
-let session=[],idx=0,selected=null,correct=0,answered=false,mode='';
-
-function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
-function set(k,v){localStorage.setItem(k,JSON.stringify(v))}
-function prepare(q){const opts=q.o.map((x,i)=>({text:x,correct:i===q.a}));return {...q,opts:shuffle(opts)}}
-function pickTopic(t,n=10){return shuffle(Q.filter(x=>x.t===t)).slice(0,n).map(prepare)}
-function startTopic(t){mode=t;session=pickTopic(t,10);start()}
-function startGeneral(){mode='Geral';session=[...pickTopic('Nacionalidade',10),...pickTopic('Direitos Políticos',10),...pickTopic('Partidos Políticos',10)];session=shuffle(session);start()}
-function startErrors(){
- const errs=get(LS.errs,{});
- const ids=Object.keys(errs);
- if(!ids.length){alert('Seu caderno de erros está vazio.');return}
- mode='Caderno de erros';session=shuffle(ids.map(id=>Q.find(x=>x.id===id)).filter(Boolean)).map(prepare);start()
-}
-function start(){idx=0;correct=0;selected=null;answered=false;document.getElementById('home').classList.add('hidden');document.getElementById('result').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');render()}
-function render(){
- const q=session[idx];selected=null;answered=false;
- qtopic.textContent=q.t+' · '+mode;qcounter.textContent=(idx+1)+' / '+session.length;bar.style.width=((idx)/session.length*100)+'%';qtext.textContent=q.q;
- answers.innerHTML='';feedback.innerHTML='';confirm.classList.remove('hidden');next.classList.add('hidden');confirm.disabled=true;
- q.opts.forEach((o,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+i)+') '+o.text;b.onclick=()=>choose(i,b);answers.appendChild(b)})
-}
-function choose(i,b){if(answered)return;selected=i;[...answers.children].forEach(x=>x.classList.remove('selected'));b.classList.add('selected');confirm.disabled=false}
-function confirmAnswer(){
- if(selected===null||answered)return;answered=true;const q=session[idx];const chosen=q.opts[selected];const good=q.opts.findIndex(x=>x.correct);
- [...answers.children].forEach((b,i)=>{b.disabled=true;if(i===good)b.classList.add('good');if(i===selected&&!chosen.correct)b.classList.add('bad')});
- const seen=get(LS.seen,0)+1;set(LS.seen,seen);
- let errs=get(LS.errs,{});
- if(chosen.correct){correct++; if(errs[q.id]){errs[q.id].streak=(errs[q.id].streak||0)+1;if(errs[q.id].streak>=2)delete errs[q.id]}}
- else{errs[q.id]={count:(errs[q.id]?.count||0)+1,streak:0,last:Date.now()}}
- set(LS.errs,errs);
- feedback.innerHTML='<div class="feedback '+(chosen.correct?'ok':'no')+'"><b>'+(chosen.correct?'Correto.':'Errado.')+'</b> '+q.e+'</div>';
- confirm.classList.add('hidden');next.classList.remove('hidden');next.textContent=idx===session.length-1?'VER RESULTADO':'PRÓXIMA';updateBadges()
-}
+const K={hist:'capibaribe_hist_v3',errs:'capibaribe_err_v3',seen:'capibaribe_seen_v3'};
+let session=[],idx=0,sel=-1,scoreN=0,answered=false,mode='';
+function g(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}} function sv(k,v){localStorage.setItem(k,JSON.stringify(v))}
+function sh(a){a=a.slice();for(let x=a.length-1;x>0;x--){let y=Math.floor(Math.random()*(x+1));[a[x],a[y]]=[a[y],a[x]]}return a}
+function prep(q){let arr=q.o.map((x,n)=>({x:x,ok:n===q.a}));return Object.assign({},q,{oo:sh(arr)})}
+function startTopic(t){mode=t;session=sh(Q.filter(q=>q.t===t)).slice(0,10).map(prep);begin()}
+function startGeneral(){mode='Prova completa';session=sh([].concat(sh(Q.filter(q=>q.t==='Nacionalidade')).slice(0,10),sh(Q.filter(q=>q.t==='Direitos Políticos')).slice(0,10),sh(Q.filter(q=>q.t==='Partidos Políticos')).slice(0,10))).map(prep);begin()}
+function startErrors(){let e=g(K.errs,{}),ids=Object.keys(e);if(!ids.length){alert('Seu caderno de erros está vazio.');return}mode='Caderno de erros';session=sh(ids.map(id=>Q.find(q=>q.id===id)).filter(Boolean)).map(prep);begin()}
+function begin(){idx=0;scoreN=0;home.classList.add('hidden');result.classList.add('hidden');quiz.classList.remove('hidden');render()}
+function render(){let q=session[idx];answered=false;sel=-1;topic.textContent=q.t+' · '+mode;counter.textContent=(idx+1)+' / '+session.length;bar.style.width=(idx/session.length*100)+'%';stem.textContent=q.s;items.innerHTML=q.i.map(x=>'<div class="item">'+x+'</div>').join('');options.innerHTML='';
+q.oo.forEach((o,n)=>{let lab=document.createElement('label');lab.className='option';let inp=document.createElement('input');inp.type='radio';inp.name='resp';inp.value=n;inp.onchange=()=>selectOpt(n,lab);let sp=document.createElement('span');sp.textContent=String.fromCharCode(65+n)+') '+o.x;lab.appendChild(inp);lab.appendChild(sp);options.appendChild(lab)});
+feedback.innerHTML='';confirmBtn.disabled=true;confirmBtn.classList.remove('hidden');nextBtn.classList.add('hidden')}
+function selectOpt(n,lab){if(answered)return;sel=n;Array.from(options.children).forEach(x=>x.classList.remove('sel'));lab.classList.add('sel');confirmBtn.disabled=false}
+function confirmAnswer(){if(sel<0||answered)return;answered=true;let q=session[idx],chosen=q.oo[sel],right=q.oo.findIndex(x=>x.ok);Array.from(options.children).forEach((lab,n)=>{lab.querySelector('input').disabled=true;if(n===right)lab.classList.add('good');if(n===sel&&!chosen.ok)lab.classList.add('bad')});
+let seenN=g(K.seen,0)+1;sv(K.seen,seenN);let er=g(K.errs,{});
+if(chosen.ok){scoreN++;if(er[q.id]){er[q.id].streak=(er[q.id].streak||0)+1;if(er[q.id].streak>=2)delete er[q.id]}}else{er[q.id]={count:(er[q.id]?.count||0)+1,streak:0,last:Date.now()}}
+sv(K.errs,er);feedback.innerHTML='<div class="feedback '+(chosen.ok?'ok':'no')+'"><b>'+(chosen.ok?'CORRETO.':'ERRADO.')+'</b> '+q.e+'</div>';confirmBtn.classList.add('hidden');nextBtn.classList.remove('hidden');nextBtn.textContent=idx===session.length-1?'VER RESULTADO':'PRÓXIMA QUESTÃO';badges()}
 function nextQuestion(){if(idx<session.length-1){idx++;render()}else finish()}
-function finish(){
- bar.style.width='100%';quiz.classList.add('hidden');result.classList.remove('hidden');
- const pct=Math.round(correct/session.length*100);score.textContent=correct+'/'+session.length;resultText.textContent=pct+'% de acertos · '+mode;
- let h=get(LS.hist,[]);h.unshift({date:new Date().toLocaleString('pt-BR'),mode,correct,total:session.length,pct});h=h.slice(0,30);set(LS.hist,h);updateStats()
-}
+function finish(){quiz.classList.add('hidden');result.classList.remove('hidden');let pct=Math.round(scoreN/session.length*100);score.textContent=scoreN+'/'+session.length;scoreText.textContent=pct+'% de acertos · '+mode;let h=g(K.hist,[]);h.unshift({d:new Date().toLocaleString('pt-BR'),m:mode,c:scoreN,t:session.length,p:pct});sv(K.hist,h.slice(0,30));stats()}
 function goHome(){quiz.classList.add('hidden');result.classList.add('hidden');home.classList.remove('hidden');showView('treino')}
-function showView(v){
- ['treino','desempenho','erros'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==v));
- document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.view===v));if(v==='desempenho')updateStats();if(v==='erros')renderErrors()
-}
-document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>showView(x.dataset.view));
-function updateBadges(){const n=Object.keys(get(LS.errs,{})).length;errCount.textContent=n;errs.textContent=n}
-function updateStats(){
- const h=get(LS.hist,[]);rounds.textContent=h.length;seen.textContent=get(LS.seen,0);errs.textContent=Object.keys(get(LS.errs,{})).length;
- avg.textContent=h.length?Math.round(h.reduce((s,x)=>s+x.pct,0)/h.length)+'%':'—';
- hist.innerHTML=h.length?'<h3>Histórico</h3>'+h.slice(0,10).map(x=>'<div class="err"><b>'+x.mode+'</b> · '+x.correct+'/'+x.total+' ('+x.pct+'%)<div class="small muted">'+x.date+'</div></div>').join(''):'<p class="muted">Faça sua primeira rodada.</p>'
-}
-function renderErrors(){
- const e=get(LS.errs,{}), ids=Object.keys(e);errList.innerHTML=ids.length?ids.map(id=>{const q=Q.find(x=>x.id===id);return q?'<div class="err"><b>'+q.t+'</b><div>'+q.q+'</div><div class="small muted">Erros: '+e[id].count+' · acertos seguidos na revisão: '+(e[id].streak||0)+'/2</div></div>':''}).join(''):'<p class="muted">Nenhum erro ativo. Excelente.</p>';updateBadges()
-}
-function clearErrors(){if(confirm('Zerar todo o caderno de erros?')){set(LS.errs,{});renderErrors();updateStats()}}
-updateBadges();updateStats();
-</script></body></html>
+function showView(v){['treino','desempenho','erros'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==v));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.v===v));if(v==='desempenho')stats();if(v==='erros')renderErrors()}
+document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>showView(x.dataset.v));
+function badges(){let n=Object.keys(g(K.errs,{})).length;errBadge.textContent=n;activeErrors.textContent=n}
+function stats(){let h=g(K.hist,[]);rounds.textContent=h.length;seen.textContent=g(K.seen,0);activeErrors.textContent=Object.keys(g(K.errs,{})).length;average.textContent=h.length?Math.round(h.reduce((a,b)=>a+b.p,0)/h.length)+'%':'—';history.innerHTML=h.length?'<h3 style="margin-top:18px">Histórico</h3>'+h.slice(0,10).map(x=>'<div class="err"><b>'+x.m+'</b> · '+x.c+'/'+x.t+' ('+x.p+'%)<div class="small muted">'+x.d+'</div></div>').join(''):'<p class="muted">Nenhuma rodada ainda.</p>';badges()}
+function renderErrors(){let e=g(K.errs,{}),ids=Object.keys(e);errorList.innerHTML=ids.length?ids.map(id=>{let q=Q.find(z=>z.id===id);return q?'<div class="err"><b>'+q.t+'</b><div>'+q.s+'</div><div class="small muted">Erros: '+e[id].count+' · recuperação: '+(e[id].streak||0)+'/2</div></div>':''}).join(''):'<p class="muted">Nenhum erro ativo.</p>';badges()}
+function clearErrors(){if(window.confirm('Zerar caderno de erros?')){sv(K.errs,{});renderErrors();stats()}}
+badges();stats();
+</script>
+</body></html>
